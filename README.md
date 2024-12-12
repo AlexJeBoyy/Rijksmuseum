@@ -65,8 +65,9 @@ Start a stand-up meeting every time you begin working on the project (which is p
 
 ## Test
 * Test every item during development.
-* Test your code in different browsers and on different devices.
-* Test the result for speed by using the LightHouse tool in the browser's Developer Tools.
+* Write tests (test plan) based on the requirements.
+* Let non-team members run these tests.
+* Write down the results in the TEST_RESULT.md document.
 
 ## Review
 * Show the result of each item in the `Done` column.
