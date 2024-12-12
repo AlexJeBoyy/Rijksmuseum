@@ -48,7 +48,7 @@ Make sure that you understand how to build it:
 * Have a Sprint Planning meeting and decide which issues you will address in the coming sprint.
 * Move them to the sprint backlog column (ToDo) on the scrum board.
   
-## Realise: development
+## Realise
 Start a stand-up meeting every time you begin working on the project (which is probably each lesson):
 * Open the scrum board
 * Each team member answers these questions:
@@ -63,34 +63,33 @@ Start a stand-up meeting every time you begin working on the project (which is p
 > * Make sure that your code is readable and has comments.
 > * Make sure that your code follows the code conventions.
 
-## Test: bug fixing
+## Test
 * Test every item during development.
 * Test your code in different browsers and on different devices.
 * Test the result for speed by using the LightHouse tool in the browser's Developer Tools.
 
 ## Review
-* Show the scrum board.
-* Show the result of each item you finished.
-* Write down the feedback you get in `REVIEW.md`.
-* Add/change items to the backlog (issues) based on the feedback in `REVIEW.md`.
+* Show the result of each item in the `Done` column.
+* Write down feedback you get in `REVIEW.md`.
+* Add/change items in the backlog (in Issues) based on the feedback in `REVIEW.md`.
 
 ## Retrospective
 * Have a retrospective meeting at the end of the sprint.
 * Use the template file `RETROSPECTIVE.md` to write down the results of the retrospectives.
 
-## Present/Discuss: review
-* In English
-* Show the issues.
-* Show the result of each item you finished.
-* Write down feedback you get in `REVIEW.md`.
-* Add/change items (in Issues) based on the feedback in `REVIEW.md`.
+## Presentation & Assessment
+In the last week you will present the results:
+* Prepare for the presentation
+* Show the end product
+* Prove that you met the criteria in `sintlucas/ASSESSMENT.MD`
+* You will be assessed on the criteria in `sintlucas/ASSESSMENT.MD`.
+* You will receive feedback on your work.
 
-## Feedback
-* During the lessons you will get feedback on your work.
-* In the last week you will present the results:
-  * PREPARE
-  * Show the end product.
-  * Explain (part of) the code you've written.
-  * Prepare for questions about your code.
-  * PROVE that you met the criteria in ASSESSMENT.MD (sintlucas folder).
-  * Know what you would do differently next time.
+## Video of your work
+Create a video of the working application:
+* Before the Presentation & Assessment, you must create a video of the working application.
+* The video should show the main functionalities of the application.
+* It should be a screencast with a voice-over.
+* The video should be maximal 25MB in size.
+* Add the video to the `sintlucas` folder.
+* Give the video a clear name, e.g. `video-playproject-your-names.mp4`.
