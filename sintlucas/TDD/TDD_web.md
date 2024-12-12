@@ -1,6 +1,8 @@
 
-# Technical Design Document for Software Developer Portfolio Website
+# Technical Design Document for project Play
 This document provides technical details based on the provided functional design document. 
+
+> This file needs to be updated with the technical details of the project!
 
 ## Technical Specifications
 * Use html/css/javascript (unless you already are experienced with frameworks like React / Vue or Svelte).
