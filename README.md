@@ -1,6 +1,6 @@
 # Project Play
 
-our trello can be found [Here](https://trello.com/b/WSnQk2Nz)
+Our trello can be found [Here](https://trello.com/b/WSnQk2Nz)
 
 This is a project in which you will work in a team.
 It will be a multidisciplinary project with MV and SD students.
@@ -63,10 +63,10 @@ Start a stand-up meeting every time you begin working on the project (which is p
 - Update the scrum board.
 - Start developing on the sprint backlog items (ToDo).
 
-> ### Don't forget
-> - Commit and push your changes regularly.
-> - Make sure that your code is readable and has comments.
-> - Make sure that your code follows the code conventions.
+### Don't forget
+- Commit and push your changes regularly.
+- Make sure that your code is readable and has comments.
+- Make sure that your code follows the code conventions.
 
 ## Test
 - Test every item during development.
