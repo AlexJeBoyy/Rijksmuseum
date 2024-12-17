@@ -1,10 +1,13 @@
 # Project Play
+
+our trello can be found [here](https://trello.com/b/WSnQk2Nz)
+
 This is a project in which you will work in a team.
 It will be a multidisciplinary project with mv students.
 
 > You will use two scrum boards:
 > One for the project group (MV + SD) and one for the development team (SD only).
-> Use Trello for the first one. The second one should be in GitHub Projects. 
+> Use Trello for the first one. The second one should be in GitHub Projects.
 > Share the Trello board with the teacher(s).
 
 ## Collect proof of your work in the 'sintlucas' folder
@@ -47,7 +50,7 @@ Make sure that you understand how to build it:
 * Prioritize the backlog items. Use a label in `GitHub Issues` to indicate the priority.
 * Have a Sprint Planning meeting and decide which issues you will address in the coming sprint.
 * Move them to the sprint backlog column (ToDo) on the scrum board.
-  
+
 ## Realise
 Start a stand-up meeting every time you begin working on the project (which is probably each lesson):
 * Open the scrum board
