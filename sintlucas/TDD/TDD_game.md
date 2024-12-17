@@ -4,9 +4,16 @@ This document provides technical details based on the provided functional design
 
 > This file needs to be updated with the technical details of the project!
 
-for the scrum we use
+for the scrum we use:
 trello
 
-we use unity version:
+we are making the game in:
+unity version
 600.0.23f1
+
+for 3D stuff we use:
+blender
+
+for 2D stuff we use:
+procreate
 

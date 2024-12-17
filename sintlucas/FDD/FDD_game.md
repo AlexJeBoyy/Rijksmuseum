@@ -1,10 +1,10 @@
 # Functional Design Document (FDD)
 
-The Rijksmuseum (https://www.rijksmuseum.nl/) is a Dutch national museum dedicated to arts and history in Amsterdam.
+The [Rijksmuseum](https://www.rijksmuseum.nl/) is a Dutch national museum dedicated to arts and history in Amsterdam.
 It has a large collection of art pieces from the Dutch Golden Age, including works by Vermeer and Rembrandt.
 
-Visitors can explore the collection by visiting the museum's website https://www.rijksmuseum.nl/nl/zoeken.
-However, the Rijksmuseum wants a more innovative way to explore the collection. For example as a game or a VR experience.
+Visitors can explore the collection by visiting the [museum's website](https://www.rijksmuseum.nl/nl/zoeken)
+However, the Rijksmuseum wants a more innovative way to explore the collection. For example as a game.
 
 Your multidisciplinary team consisting of designers and developers, is asked to come up with a solution.
 
