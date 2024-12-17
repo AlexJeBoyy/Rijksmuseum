@@ -8,12 +8,12 @@ for the scrum we use:
 trello
 
 we are making the game in:
-unity version
+Unity version
 600.0.23f1
 
 for 3D stuff we use:
-blender
+Blender
 
 for 2D stuff we use:
-procreate
+Procreate
 
