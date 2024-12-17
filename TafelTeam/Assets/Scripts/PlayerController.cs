@@ -1,16 +1,42 @@
+using Unity.VisualScripting;
 using UnityEngine;
-
+using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    GameObject cam;
+    private CharacterController controller;
+    Vector2 moveInput;
+    private PlayerControls inputActions;
+
+    [SerializeField] private float speed = 5f;
+    private void Awake()
     {
-        
+        inputActions = new PlayerControls();
+        controller = GetComponent<CharacterController>();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void OnEnable()
     {
-        
+        inputActions.Enable();
+        inputActions.Player.Move.performed += OnMove;
+        inputActions.Player.Move.canceled += OnMove;
+    }
+
+    private void OnDisable()
+    {
+        inputActions.Disable();
+        inputActions.Player.Move.performed -= OnMove;
+        inputActions.Player.Move.canceled -= OnMove;
+    }
+
+    private void OnMove(InputAction.CallbackContext context)
+    {
+        moveInput = context.ReadValue<Vector2>();
+    }
+
+    private void Update()
+    {
+        Vector3 move = new Vector3(moveInput.x, 0f, 0f);
+        controller.Move(move * speed * Time.deltaTime);
     }
 }
