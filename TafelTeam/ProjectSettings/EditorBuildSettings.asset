@@ -14,6 +14,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/DeanPauseScene.unity
     guid: 482bee2e347ff84489e7b3e74d439ed9
+  - enabled: 1
+    path: Assets/Scenes/DeanAboutUs.unity
+    guid: 754c07312fef86f42841826381316dd0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: f8324de161955594c80b56652daa6805, type: 3}
   m_UseUCBPForAssetBundles: 0

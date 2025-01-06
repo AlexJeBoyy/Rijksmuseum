@@ -8,7 +8,7 @@ public class menuInput : MonoBehaviour
     public void ToMainScene()
     {
         SceneManager.LoadScene("MainScene");
-        Debug.Log("enter main scene");
+        Debug.Log("Main Scene");
     }
 
     public void QuitGame()
@@ -19,6 +19,12 @@ public class menuInput : MonoBehaviour
     public void ToMainMenu()
     {
         SceneManager.LoadScene("DeanPauseScene");
-        Debug.Log("Quit game");
+        Debug.Log("Main Menu");
+    }
+
+    public void ToAboutPage()
+    {
+        SceneManager.LoadScene("DeanAboutUs");
+        Debug.Log("About Page");
     }
 }
