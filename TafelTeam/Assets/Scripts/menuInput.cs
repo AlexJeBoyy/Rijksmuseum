@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class menuInput : MonoBehaviour
 {
-    public void ToMain()
+    public void ToMainScene()
     {
         SceneManager.LoadScene("MainScene");
         Debug.Log("enter main scene");
@@ -14,6 +14,11 @@ public class menuInput : MonoBehaviour
     public void QuitGame()
     {
         Application.Quit();
+        Debug.Log("Quit game");
+    }
+    public void ToMainMenu()
+    {
+        SceneManager.LoadScene("DeanPauseScene");
         Debug.Log("Quit game");
     }
 }
