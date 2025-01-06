@@ -12,18 +12,19 @@ public class ZoomCam : MonoBehaviour
         zoomCam.enabled = false;
         camOn = false;
     }
-    private void Update()
-    {
-
-    }
+    
     public static void EnableCam()
     {
         Vector3 camPos = PaintingControl.paintingPos;
         camPos = new Vector3(camPos.x,camPos.y,-0.55f);
-        Debug.Log(camPos);
         zoomCam.transform.position = camPos;
         zoomCam.enabled = true;
         camOn = true;
+    }
+    public static void DisableCam()
+    {
+        zoomCam.enabled = false;
+        camOn = false;
     }
     public void EscapeClicked(InputAction.CallbackContext ctx)
     {

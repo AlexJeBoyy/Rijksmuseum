@@ -38,8 +38,13 @@ public class PlayerController : MonoBehaviour
     {
         if (ZoomCam.camOn == false)
         {
+            //animator = true
             Vector3 move = new Vector3(moveInput.x, 0f, 0f);
             controller.Move(move * speed * Time.deltaTime);
+        }
+        else
+        {
+            //animator = false
         }
     }
 }
