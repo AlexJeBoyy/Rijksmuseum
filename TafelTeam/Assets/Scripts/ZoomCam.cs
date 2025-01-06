@@ -12,7 +12,7 @@ public class ZoomCam : MonoBehaviour
         zoomCam.enabled = false;
         camOn = false;
     }
-    
+    //moves the cam to the painting and enables it
     public static void EnableCam()
     {
         Vector3 camPos = PaintingControl.paintingPos;
@@ -21,11 +21,13 @@ public class ZoomCam : MonoBehaviour
         zoomCam.enabled = true;
         camOn = true;
     }
+    //disables the cam
     public static void DisableCam()
     {
         zoomCam.enabled = false;
         camOn = false;
     }
+    //when escaped is clicked do these actions
     public void EscapeClicked(InputAction.CallbackContext ctx)
     {
         //when start input
