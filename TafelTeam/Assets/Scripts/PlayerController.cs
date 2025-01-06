@@ -14,7 +14,7 @@ public class PlayerController : MonoBehaviour
         inputActions = new PlayerControls();
         controller = GetComponent<CharacterController>();
     }
-
+    //handles the movement
     private void OnEnable()
     {
         inputActions.Enable();
@@ -36,6 +36,7 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        //makes it so that if you are zoomed in you cant move
         if (ZoomCam.camOn == false)
         {
             //animator = true
