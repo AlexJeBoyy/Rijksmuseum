@@ -6,8 +6,10 @@ public class ZoomCam : MonoBehaviour
 {
     public static bool camOn = false;
     public static Camera zoomCam;
+    public static GameObject inventory;
     private void Start()
     {
+        inventory = GameObject.FindGameObjectWithTag("Inventory");
         zoomCam = GetComponent<Camera>();
         zoomCam.enabled = false;
         camOn = false;
@@ -20,11 +22,13 @@ public class ZoomCam : MonoBehaviour
         zoomCam.transform.position = camPos;
         zoomCam.enabled = true;
         camOn = true;
+        inventory.SetActive(true);
     }
     //disables the cam
     public static void DisableCam()
     {
         zoomCam.enabled = false;
+        inventory.SetActive(false);
         camOn = false;
     }
     //when escaped is clicked do these actions
