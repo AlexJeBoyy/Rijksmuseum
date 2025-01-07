@@ -18,13 +18,13 @@ public class menuInput : MonoBehaviour
     }
     public void ToMainMenu()
     {
-        SceneManager.LoadScene("DeanPauseScene");
+        SceneManager.LoadScene("MainMenu");
         Debug.Log("Main Menu");
     }
 
     public void ToAboutPage()
     {
-        SceneManager.LoadScene("DeanAboutUs");
+        SceneManager.LoadScene("AboutUs");
         Debug.Log("About Page");
     }
 }
