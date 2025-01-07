@@ -5,26 +5,31 @@ using UnityEngine.SceneManagement;
 
 public class menuInput : MonoBehaviour
 {
+    //ToMainScene
     public void ToMainScene()
     {
         SceneManager.LoadScene("MainScene");
         Debug.Log("Main Scene");
     }
 
+    //QuitGame
     public void QuitGame()
     {
         Application.Quit();
         Debug.Log("Quit game");
     }
+
+    //ToMainMenu
     public void ToMainMenu()
     {
         SceneManager.LoadScene("MainMenu");
         Debug.Log("Main Menu");
     }
 
-    public void ToAboutPage()
+    //ToAboutUs
+    public void ToAboutUs()
     {
         SceneManager.LoadScene("AboutUs");
-        Debug.Log("About Page");
+        Debug.Log("About Us");
     }
 }
