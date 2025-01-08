@@ -19,7 +19,9 @@ public class ZoomCam : MonoBehaviour
     public static void EnableCam()
     {
         Vector3 camPos = PaintingControl.paintingPos;
-        camPos = new Vector3(camPos.x, 0.26f, -0.71f);
+        camPos = new Vector3(camPos.x, 0.46f, -0.74f);
+        
+        //camRot = zoomCam.transform.rotation(camPos,camPos,camPos);
         Vector3 invPos = PaintingControl.inventoryPos;
         invPos = new Vector3(invPos.x, -.61f, 2.22f);
         inventory.transform.position = invPos;
