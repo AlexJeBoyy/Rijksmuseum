@@ -9,20 +9,25 @@ public class ZoomCam : MonoBehaviour
     public static GameObject inventory;
     private void Start()
     {
-        inventory = GameObject.FindGameObjectWithTag("Inventory");
+        inventory = Refferences.Instance.Inventory;
         zoomCam = GetComponent<Camera>();
         zoomCam.enabled = false;
+        inventory.SetActive(false);
         camOn = false;
     }
     //moves the cam to the painting and enables it
     public static void EnableCam()
     {
         Vector3 camPos = PaintingControl.paintingPos;
-        camPos = new Vector3(camPos.x,camPos.y,-0.55f);
+        camPos = new Vector3(camPos.x, 0.26f, -0.71f);
+        Vector3 invPos = PaintingControl.inventoryPos;
+        invPos = new Vector3(invPos.x, -.61f, 2.22f);
+        inventory.transform.position = invPos;
         zoomCam.transform.position = camPos;
         zoomCam.enabled = true;
-        camOn = true;
         inventory.SetActive(true);
+        camOn = true;
+        
     }
     //disables the cam
     public static void DisableCam()
@@ -41,6 +46,7 @@ public class ZoomCam : MonoBehaviour
         {
             zoomCam.enabled = false;
             camOn = false;
+            inventory.SetActive(false);
         }
         //When button released
         //if (ctx.canceled) { }
