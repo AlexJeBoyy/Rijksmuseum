@@ -7,6 +7,9 @@ public class ZoomCam : MonoBehaviour
     public static bool camOn = false;
     public static Camera zoomCam;
     public static GameObject inventory;
+    private float timer = .2f;
+    private static bool timerRunning = false;
+    
     private void Start()
     {
         inventory = Refferences.Instance.Inventory;
@@ -28,8 +31,8 @@ public class ZoomCam : MonoBehaviour
         zoomCam.transform.position = camPos;
         zoomCam.enabled = true;
         inventory.SetActive(true);
-        camOn = true;
-        
+        timerRunning = true;
+        InventoryManager.Instance.ListItems();
     }
     //disables the cam
     public static void DisableCam()
@@ -47,10 +50,24 @@ public class ZoomCam : MonoBehaviour
         if (ctx.performed)
         {
             zoomCam.enabled = false;
-            camOn = false;
             inventory.SetActive(false);
+            camOn = false;
         }
         //When button released
         //if (ctx.canceled) { }
+    }
+
+    public void Update()
+    {
+        if (timerRunning)
+        {
+            timer -= Time.deltaTime;
+
+            if (timer <= 0.0f)
+            {
+                camOn = true ;
+                timerRunning = false;
+            }
+        }
     }
 }
