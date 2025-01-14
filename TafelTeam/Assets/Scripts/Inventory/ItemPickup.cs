@@ -16,5 +16,6 @@ public class ItemPickup : MonoBehaviour
     private void OnMouseDown()
     {
         Pickup();
+        InventoryManager.Instance.ListItems();
     }
 }
