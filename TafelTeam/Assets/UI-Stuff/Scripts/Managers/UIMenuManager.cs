@@ -20,6 +20,8 @@ namespace SlimUI.ModernMenu{
         public GameObject exitMenu;
         [Tooltip("Optional 4th Menu")]
         public GameObject extrasMenu;
+        [Tooltip("Optional 5th Menu")]
+        public GameObject artMenu;
 
         public enum Theme {custom1, custom2, custom3};
         [Header("THEME SETTINGS")]
@@ -247,13 +249,23 @@ namespace SlimUI.ModernMenu{
 			DisablePlayCampaign();
 		}
 
-		public void ExtrasMenu(){
-			playMenu.SetActive(false);
-			if(extrasMenu) extrasMenu.SetActive(true);
-			exitMenu.SetActive(false);
-		}
+        public void ExtrasMenu()
+        {
+            playMenu.SetActive(false);
+            extrasMenu.SetActive(true);  // No need for the null check if you are sure extrasMenu is always assigned
+            artMenu.SetActive(false);
+            exitMenu.SetActive(false);
+        }
 
-		public void QuitGame(){
+        public void ArtMenu()
+        {
+            playMenu.SetActive(false);
+            extrasMenu.SetActive(false);
+            artMenu.SetActive(true);  //Dean added this.
+            exitMenu.SetActive(false);
+        }
+
+        public void QuitGame(){
 			#if UNITY_EDITOR
 				UnityEditor.EditorApplication.isPlaying = false;
 			#else
