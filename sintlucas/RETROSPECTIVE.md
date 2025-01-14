@@ -19,4 +19,3 @@ In this document you will write down some conclusions.
 
 
 
-...etc...

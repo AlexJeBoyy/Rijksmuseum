@@ -7,7 +7,3 @@ In this document you will write down the feedback and suggestions for improvemen
 ## First Review [Date here]
 Feedback and suggestions for improvements:
 *
-
-
-
-...etc...

@@ -17,10 +17,13 @@ Of course, the developers will have to make sure that the design is feasible and
 * Develop a new application for the Rijksmuseum (SD):
   * Use images from the Rijksmuseum collection.
   * Make sure you comply with image copyright requirements (https://www.rijksmuseum.nl/nl/onderzoek/onderzoek-doen/data/beleid)
-  * Bonus: the application uses the Rijksmuseum API to fetch data (https://data.rijksmuseum.nl/object-metadata/api/).
-  * A game or VR experience that mirrors the design created by the designers.
+  * A game that mirrors the design created by the designers.
 
 ## Non-functional requirements
 * The application should be tested.
 * The application should be optimized for performance.
+
+
+
+character in a 2d scene left to right, 3d background, 2d character.
 
