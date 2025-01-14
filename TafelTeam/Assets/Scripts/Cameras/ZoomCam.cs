@@ -1,6 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using static UnityEditor.Progress;
 
 public class ZoomCam : MonoBehaviour
 {
@@ -9,9 +10,11 @@ public class ZoomCam : MonoBehaviour
     public static GameObject inventory;
     private float timer = .2f;
     private static bool timerRunning = false;
-    
+    public static int currentPaintingId = -1;
+
     private void Start()
     {
+       
         inventory = Refferences.Instance.Inventory;
         zoomCam = GetComponent<Camera>();
         zoomCam.enabled = false;
@@ -21,12 +24,15 @@ public class ZoomCam : MonoBehaviour
     //moves the cam to the painting and enables it
     public static void EnableCam()
     {
+        currentPaintingId = paintingId;
+
         Vector3 camPos = PaintingControl.paintingPos;
         camPos = new Vector3(camPos.x, 0.46f, -0.74f);
         
         //camRot = zoomCam.transform.rotation(camPos,camPos,camPos);
         Vector3 invPos = PaintingControl.inventoryPos;
         invPos = new Vector3(invPos.x, -.61f, 2.22f);
+
         inventory.transform.position = invPos;
         zoomCam.transform.position = camPos;
         zoomCam.enabled = true;
@@ -40,6 +46,7 @@ public class ZoomCam : MonoBehaviour
         zoomCam.enabled = false;
         inventory.SetActive(false);
         camOn = false;
+        currentPaintingId = -1;
     }
     //when escaped is clicked do these actions
     public void EscapeClicked(InputAction.CallbackContext ctx)
@@ -49,9 +56,7 @@ public class ZoomCam : MonoBehaviour
         //when pressed in
         if (ctx.performed)
         {
-            zoomCam.enabled = false;
-            inventory.SetActive(false);
-            camOn = false;
+            DisableCam();
         }
         //When button released
         //if (ctx.canceled) { }

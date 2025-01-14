@@ -53,7 +53,7 @@ public class InventoryManager : MonoBehaviour
             var itemToPainting = obj.GetComponent<ItemToPainting>();
             if (itemToPainting != null)
             {
-                itemToPainting.Item = item; // Dynamically link the Item
+                itemToPainting.Item = item; //dynamically link the Item
             }
         }
     }

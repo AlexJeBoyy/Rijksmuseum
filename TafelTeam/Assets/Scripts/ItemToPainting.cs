@@ -7,18 +7,24 @@ using UnityEngine;
 public class ItemToPainting : MonoBehaviour
 {
     public Item Item;
-  
+    public PaintingControl Controller;
+    public GameObject itemID;
+    
+
     private void OnMouseDown()
     {
         if (Item == null)
         {
-            Debug.LogError("Item is not assigned in ItemToPainting!");
+            Debug.LogError("Item is not assigned in ItemToPainting");
             return;
         }
-
-        Debug.Log($"Clicked on item: {Item.itemName}");
-        FinishedPuzzle(Item);
-        InventoryManager.Instance.ListItems();
+        //if item id of painting is the same as id on painting you place the painting on it 
+        if (Item.id == 0)
+        {
+            FinishedPuzzle(Item);
+            InventoryManager.Instance.ListItems();
+        }
+         
     }
 
     public void FinishedPuzzle(Item item)
@@ -26,7 +32,7 @@ public class ItemToPainting : MonoBehaviour
         GameObject paintingPos = ItemLocationManager.Instance.GetLocation(item);
         if (paintingPos == null)
         {
-            Debug.LogError($"The location for item '{item.itemName}' is not assigned!");
+            Debug.LogError($"The location for item {item.itemName} is not assigned");
             return;
         }
 
