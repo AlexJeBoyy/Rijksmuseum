@@ -9,12 +9,14 @@ public class ItemPickup : MonoBehaviour
         if (ZoomCam.camOn == true)
         {
             InventoryManager.Instance.Add(Item);
-            Destroy(gameObject);
+            //Destroy(gameObject);
+            gameObject.SetActive(false);
         }
     }
 
     private void OnMouseDown()
     {
         Pickup();
+        InventoryManager.Instance.ListItems();
     }
 }
