@@ -144,6 +144,7 @@ GameObject:
   - component: {fileID: 7346936517875641509}
   - component: {fileID: 6259614092282049296}
   - component: {fileID: 5070938868040178643}
+  - component: {fileID: 7468190572440968786}
   m_Layer: 0
   m_Name: Grid
   m_TagString: Untagged
@@ -286,6 +287,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.5599995, y: 2.5599997, z: 0.20000006}
   m_Center: {x: 0.0000019073486, y: -0.00000047683716, z: 0.0000019073486}
+--- !u!114 &7468190572440968786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3069502368068808318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52486e8ac150f3748b2e6fb5cccee809, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Item: {fileID: 0}
+  Items: []
 --- !u!1 &5234618585665042251
 GameObject:
   m_ObjectHideFlags: 0

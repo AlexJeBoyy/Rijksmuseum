@@ -49,6 +49,12 @@ public class InventoryManager : MonoBehaviour
 
             itemName.text = item.itemName;
             itemIcon.sprite = item.icon;
+
+            var itemToPainting = obj.GetComponent<ItemToPainting>();
+            if (itemToPainting != null)
+            {
+                itemToPainting.Item = item; // Dynamically link the Item
+            }
         }
     }
 }
