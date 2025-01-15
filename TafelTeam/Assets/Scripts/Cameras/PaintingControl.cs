@@ -12,6 +12,6 @@ public class PaintingControl : MonoBehaviour
         
         paintingPos = gameObject.transform.position;
         inventoryPos = gameObject.transform.position;
-        ZoomCam.EnableCam();
+        ZoomCam.EnableCam(id);
     }
 }

@@ -43,6 +43,11 @@ public class InventoryManager : MonoBehaviour
         }
         foreach (Item item in Items)
         {
+            //if (ZoomCam.currentPaintingId != -1 && item.id != ZoomCam.currentPaintingId)
+            //{
+            //    // Skip items that don't match the current painting's ID
+            //    continue;
+            //}
             GameObject obj = Instantiate(InventoryItem, ItemContent);
             var itemName = obj.transform.Find("ItemName").GetComponent<TMP_Text>();
             var itemIcon = obj.transform.Find("ItemIcon").GetComponent<Image>();

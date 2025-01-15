@@ -9,22 +9,28 @@ public class ItemToPainting : MonoBehaviour
     public Item Item;
     public PaintingControl Controller;
     public GameObject itemID;
-    
+
 
     private void OnMouseDown()
     {
-        if (Item == null)
+        if (ZoomCam.camOn && Item != null)
         {
-            Debug.LogError("Item is not assigned in ItemToPainting");
-            return;
+            // Check if the item corresponds to the current painting ID
+            if (Item.id == ZoomCam.currentPaintingId)
+            {
+                Debug.Log($"Clicked on inventory item: {Item.itemName}");
+                FinishedPuzzle(Item);
+                InventoryManager.Instance.ListItems();
+            }
+            else
+            {
+                Debug.LogWarning($"Item {Item.itemName} does not match the current painting ID.");
+            }
         }
-        //if item id of painting is the same as id on painting you place the painting on it 
-        if (Item.id == 0)
+        else
         {
-            FinishedPuzzle(Item);
-            InventoryManager.Instance.ListItems();
+            Debug.LogWarning("ZoomCam is not active or the Item is not assigned.");
         }
-         
     }
 
     public void FinishedPuzzle(Item item)
