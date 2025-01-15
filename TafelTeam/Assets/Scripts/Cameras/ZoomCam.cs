@@ -11,6 +11,7 @@ public class ZoomCam : MonoBehaviour
     private float timer = .2f;
     private static bool timerRunning = false;
     public static int currentPaintingId = -1;
+    public static int paintingId; // dean bugfix
 
     private void Start()
     {
