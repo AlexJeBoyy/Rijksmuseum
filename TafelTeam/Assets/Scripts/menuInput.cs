@@ -5,10 +5,9 @@ using UnityEngine.SceneManagement;
 
 public class menuInput : MonoBehaviour
 {
-    // Update is called once per frame
     void Update()
     {
-        // Check if the spacebar is pressed
+        // if spacebar = yes go to mainMenu
         if (Input.GetKeyDown(KeyCode.Space))
         {
             ToMainMenu();
