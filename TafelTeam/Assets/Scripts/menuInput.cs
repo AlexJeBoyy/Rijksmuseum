@@ -5,6 +5,15 @@ using UnityEngine.SceneManagement;
 
 public class menuInput : MonoBehaviour
 {
+    // Update is called once per frame
+    void Update()
+    {
+        // Check if the spacebar is pressed
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            ToMainMenu();
+        }
+    }
     //ToMainScene
     public void ToMainScene()
     {
