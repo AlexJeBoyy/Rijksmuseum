@@ -4,6 +4,15 @@ public class pauseMenu : MonoBehaviour
 {
     public GameObject PausePanel;
 
+
+    void Update()
+    {
+        // if spacebar = yes go to mainMenu
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            Pause();
+        }
+    }
     public void Pause() 
     {
         PausePanel.SetActive(true);

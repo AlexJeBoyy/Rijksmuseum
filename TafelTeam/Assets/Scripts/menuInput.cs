@@ -13,6 +13,7 @@ public class menuInput : MonoBehaviour
             ToMainMenu();
         }
     }
+
     //ToMainScene
     public void ToMainScene()
     {

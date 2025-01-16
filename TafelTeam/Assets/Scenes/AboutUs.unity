@@ -166,6 +166,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 347641224}
+  - {fileID: 529670311}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &249262234
@@ -679,7 +680,7 @@ GameObject:
   - component: {fileID: 403563484}
   - component: {fileID: 403563483}
   m_Layer: 5
-  m_Name: Nachtwacht
+  m_Name: NightWatch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -787,7 +788,7 @@ MonoBehaviour:
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: Nachtwacht - detailed for the time i think
+            m_StringArgument: The Night Watch - Is a detailed paintings for the time.
             m_BoolArgument: 0
           m_CallState: 2
 --- !u!114 &403563486
@@ -1412,12 +1413,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 529670308}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 249262233}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &563253349 stripped
 MonoBehaviour:
@@ -1462,13 +1463,25 @@ PrefabInstance:
       propertyPath: m_Color.g
       value: 0.8923223
       objectReference: {fileID: 0}
+    - target: {fileID: 351642386171386795, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 351642386171386795, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 58
+      objectReference: {fileID: 0}
+    - target: {fileID: 351642386171386795, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 534
+      objectReference: {fileID: 0}
     - target: {fileID: 351642386185560225, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 91d6b5fb89522d243adfc6e0c9de0e23, type: 3}
     - target: {fileID: 351642386199337768, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
-      value: Dean - Scrum Master. Made all the menu
+      value: Dean - Scrum Master. Made the menu
       objectReference: {fileID: 0}
     - target: {fileID: 351642386199337770, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1558,6 +1571,10 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 351642386531920310, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 252af7d50a3f69642bcc4c80bdcd6bae, type: 3}
     - target: {fileID: 351642386639424584, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: ToLiviaStuff
@@ -1568,7 +1585,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 351642386639424585, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
-      value: Livia made; character concept character animation
+      value: Livia made - character concept character animation
       objectReference: {fileID: 0}
     - target: {fileID: 351642386639424587, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1640,7 +1657,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 351642387022362942, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -221
+      value: -205
       objectReference: {fileID: 0}
     - target: {fileID: 351642387022362942, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_ConstrainProportionsScale
@@ -1764,19 +1781,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 351642387760220686, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 842.54
+      value: 854.26
       objectReference: {fileID: 0}
     - target: {fileID: 351642387760220686, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 36.32
+      value: -22.72
+      objectReference: {fileID: 0}
+    - target: {fileID: 351642387760220686, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 351642387760220686, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 580.54
+      value: 574.68
       objectReference: {fileID: 0}
     - target: {fileID: 351642387760220686, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -195.88
+      value: -225.4
       objectReference: {fileID: 0}
     - target: {fileID: 351642387804204851, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_CellSize.y
@@ -2560,7 +2581,7 @@ GameObject:
   - component: {fileID: 711477180}
   - component: {fileID: 711477179}
   m_Layer: 5
-  m_Name: Letter
+  m_Name: TheLetter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2897,7 +2918,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: fe0f74aea79125a45bcceb45d8d7b43e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ba137d059d8339e4c9ae4462c2fb68e6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3401,7 +3422,7 @@ GameObject:
   - component: {fileID: 1173136185}
   - component: {fileID: 1173136184}
   m_Layer: 5
-  m_Name: 3
+  m_Name: Astronomer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3509,7 +3530,8 @@ MonoBehaviour:
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: Art Piece placeholder 3
+            m_StringArgument: 'The Astronomer - It shows an astronomer looking at
+              a globe. The astronomer''s profession is shown by the celestial globe. '
             m_BoolArgument: 0
           m_CallState: 2
 --- !u!114 &1173136187
@@ -3702,7 +3724,7 @@ GameObject:
   - component: {fileID: 1270928038}
   - component: {fileID: 1270928037}
   m_Layer: 5
-  m_Name: 2
+  m_Name: LutePlayer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3810,7 +3832,7 @@ MonoBehaviour:
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: Art Piece placeholder 2
+            m_StringArgument: The Lute Player - some random ass musician.
             m_BoolArgument: 0
           m_CallState: 2
 --- !u!114 &1270928040
@@ -3995,7 +4017,7 @@ GameObject:
   - component: {fileID: 1423699924}
   - component: {fileID: 1423699923}
   m_Layer: 5
-  m_Name: 6
+  m_Name: Milkmaid
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4103,7 +4125,8 @@ MonoBehaviour:
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: Art Piece placeholder 6 text
+            m_StringArgument: The Minkmaid - some poor ahh woman, idk how she got
+              a paintings.
             m_BoolArgument: 0
           m_CallState: 2
 --- !u!114 &1423699926
@@ -4889,7 +4912,7 @@ GameObject:
   - component: {fileID: 1785818547}
   - component: {fileID: 1785818546}
   m_Layer: 5
-  m_Name: 4
+  m_Name: SelfPortrait
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4997,7 +5020,8 @@ MonoBehaviour:
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: Art Piece placeholder 4
+            m_StringArgument: Self-portrait (Rembrandt) - He made like 10 editions,
+              my mans was like a narcicist or something idk tho.
             m_BoolArgument: 0
           m_CallState: 2
 --- !u!114 &1785818549
@@ -5292,7 +5316,7 @@ GameObject:
   - component: {fileID: 1811257106}
   - component: {fileID: 1811257105}
   m_Layer: 5
-  m_Name: 5
+  m_Name: MerryDrinker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5400,7 +5424,7 @@ MonoBehaviour:
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
-            m_StringArgument: Art Piece placeholder 5
+            m_StringArgument: The Merry Drinker - some rich drunk guy.
             m_BoolArgument: 0
           m_CallState: 2
 --- !u!114 &1811257108
@@ -6092,8 +6116,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 475.48, y: -244.05}
-  m_SizeDelta: {x: 950.95, y: 10.71}
+  m_AnchoredPosition: {x: 475.48, y: -234.02}
+  m_SizeDelta: {x: 950.95, y: 30.78}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2120362897
 GameObject:
@@ -6177,5 +6201,4 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 680249355}
   - {fileID: 249262233}
-  - {fileID: 529670311}
   - {fileID: 582312713}
