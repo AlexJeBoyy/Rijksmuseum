@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using UnityEditor;
 using UnityEngine;
 
 public class ItemLocationManager : MonoBehaviour
@@ -8,11 +9,20 @@ public class ItemLocationManager : MonoBehaviour
     [System.Serializable]
     public class ItemLocation
     {
-        public Item item; // The ScriptableObject
-        public GameObject location; // The associated GameObject in the scene
+        public Item item;
+        public GameObject location;
+        public bool isPlaced = false; 
     }
 
     public List<ItemLocation> itemLocations = new List<ItemLocation>();
+    //start is only used for debugging, can be deleted
+    private void Start()
+    {
+        foreach (var mapping in itemLocations)
+        {
+            Debug.Log($"Item in list: {mapping.item.itemName}, isPlaced = {mapping.isPlaced}");
+        }
+    }
 
     private void Awake()
     {
@@ -25,16 +35,51 @@ public class ItemLocationManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
-
+    //checks if the gameobject has a loctaion set to it
     public GameObject GetLocation(Item item)
     {
-        foreach (var mapping in itemLocations)
+        foreach (var bark in itemLocations)
         {
-            if (mapping.item == item)
-                return mapping.location;
+            if (bark.item == item)
+                return bark.location;
         }
 
         Debug.LogError($"No location found for item: {item.itemName}");
         return null;
+    }
+   
+    //marks the object as placed 
+    public void MarkAsPlaced(Item item)
+    {
+        foreach (var mapping in itemLocations)
+        {
+            if (mapping.item == item)
+            {
+                mapping.isPlaced = true;
+                Debug.Log($"Marking item {item.itemName} as placed.");
+                return;
+            }
+        }
+
+        Debug.LogError($"Item not found in mapping: {item.itemName}");
+    }
+    //checks if all pieces are placed so you can win the game
+    public bool AreAllPiecesPlaced()
+    {
+        foreach (var meow in itemLocations)
+        {
+            Debug.Log($"{meow.item.itemName}: isPlaced = {meow.isPlaced}");
+            if (!meow.isPlaced)
+            {
+                Debug.Log("Not all pieces placed yet");
+                //checks if everything is placed and return false if its not
+                return false; 
+
+            }
+            
+        }
+        Debug.Log("all pieces placed");
+        return true;
+        
     }
 }

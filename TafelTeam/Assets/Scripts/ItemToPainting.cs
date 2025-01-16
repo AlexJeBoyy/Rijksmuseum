@@ -15,17 +15,19 @@ public class ItemToPainting : MonoBehaviour
     {
         if (ZoomCam.camOn && Item != null)
         {
-            // Check if the item corresponds to the current painting ID
+            // Check if the camera is on the painting the same as the item id
             if (Item.id == ZoomCam.currentPaintingId)
             {
-                Debug.Log($"Clicked on inventory item: {Item.itemName}");
                 FinishedPuzzle(Item);
+                ItemLocationManager.Instance.AreAllPiecesPlaced();
+                //if (ItemLocationManager.Instance.AreAllPiecesPlaced())
+                //{
+                //   //when all pieces placed do stuff
+                //}
+                
                 InventoryManager.Instance.ListItems();
             }
-            else
-            {
-                Debug.LogWarning($"Item {Item.itemName} does not match the current painting ID.");
-            }
+            
         }
         else
         {
@@ -33,6 +35,7 @@ public class ItemToPainting : MonoBehaviour
         }
     }
 
+    //handles the painting pieces being placed again from the inventory 
     public void FinishedPuzzle(Item item)
     {
         GameObject paintingPos = ItemLocationManager.Instance.GetLocation(item);
@@ -43,6 +46,7 @@ public class ItemToPainting : MonoBehaviour
         }
 
         paintingPos.SetActive(true);
+        ItemLocationManager.Instance.MarkAsPlaced(item);
         InventoryManager.Instance.Remove(item);
     }
 }
