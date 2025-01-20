@@ -3754,7 +3754,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 352915704992195996, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_Name
-      value: newPauseMenu
+      value: PauseMenu
       objectReference: {fileID: 0}
     - target: {fileID: 352915704992195996, guid: 0a68be1bd13d8694e8d8fe85574ac075, type: 3}
       propertyPath: m_IsActive
@@ -6051,8 +6051,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: pause stuff
       objectReference: {fileID: 0}
+    - target: {fileID: 8318402263111068056, guid: 372d608435486b64f8b2ec92ec2fba7c, type: 3}
+      propertyPath: m_Name
+      value: PauseButton
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4925529643792489767, guid: 372d608435486b64f8b2ec92ec2fba7c, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 3681903264185180527, guid: 372d608435486b64f8b2ec92ec2fba7c, type: 3}
       insertIndex: -1
