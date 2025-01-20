@@ -122,19 +122,22 @@ namespace SlimUI.ModernMenu{
 		public void PlayCampaign(){
 			exitMenu.SetActive(false);
 			if(extrasMenu) extrasMenu.SetActive(false);
-			playMenu.SetActive(true);}
+			playMenu.SetActive(true);
+		}
 		
 		public void PlayCampaignMobile(){
 			exitMenu.SetActive(false);
 			if(extrasMenu) extrasMenu.SetActive(false);
 			playMenu.SetActive(true);
-			mainMenu.SetActive(false);}
+			mainMenu.SetActive(false);
+		}
 
 		public void ReturnMenu(){
 			playMenu.SetActive(false);
 			if(extrasMenu) extrasMenu.SetActive(false);
 			exitMenu.SetActive(false);
-			mainMenu.SetActive(true);}
+			mainMenu.SetActive(true);
+		}
 
 		public void LoadScene(string scene){
 			if(scene != ""){
@@ -143,14 +146,17 @@ namespace SlimUI.ModernMenu{
 		}
 
 		public void  DisablePlayCampaign(){
-			playMenu.SetActive(false);}
+			playMenu.SetActive(false);
+		}
 
 		public void Position2(){
 			DisablePlayCampaign();
-			CameraObject.SetFloat("Animate",1);}
+			CameraObject.SetFloat("Animate",1);
+		}
 
 		public void Position1(){
-			CameraObject.SetFloat("Animate",0);}
+			CameraObject.SetFloat("Animate",0);
+		}
 
 		void DisablePanels(){
 			PanelControls.SetActive(false);
@@ -168,68 +174,80 @@ namespace SlimUI.ModernMenu{
 			PanelCombat.SetActive(false);
 			lineCombat.SetActive(false);
 			PanelGeneral.SetActive(false);
-			lineGeneral.SetActive(false);}
+			lineGeneral.SetActive(false);
+		}
 
 		public void GamePanel(){
 			DisablePanels();
 			PanelGame.SetActive(true);
-			lineGame.SetActive(true);}
+			lineGame.SetActive(true);
+		}
 
 		public void VideoPanel(){
 			DisablePanels();
 			PanelVideo.SetActive(true);
-			lineVideo.SetActive(true);}
+			lineVideo.SetActive(true);
+		}
 
 		public void ControlsPanel(){
 			DisablePanels();
 			PanelControls.SetActive(true);
-			lineControls.SetActive(true);}
+			lineControls.SetActive(true);
+		}
 
 		public void KeyBindingsPanel(){
 			DisablePanels();
 			MovementPanel();
 			PanelKeyBindings.SetActive(true);
-			lineKeyBindings.SetActive(true);}
+			lineKeyBindings.SetActive(true);
+		}
 
 		public void MovementPanel(){
 			DisablePanels();
 			PanelKeyBindings.SetActive(true);
 			PanelMovement.SetActive(true);
-			lineMovement.SetActive(true);}
+			lineMovement.SetActive(true);
+		}
 
 		public void CombatPanel(){
 			DisablePanels();
 			PanelKeyBindings.SetActive(true);
 			PanelCombat.SetActive(true);
-			lineCombat.SetActive(true);}
+			lineCombat.SetActive(true);
+		}
 
 		public void GeneralPanel(){
 			DisablePanels();
 			PanelKeyBindings.SetActive(true);
 			PanelGeneral.SetActive(true);
-			lineGeneral.SetActive(true);}
+			lineGeneral.SetActive(true);
+		}
 
 		public void PlayHover(){
-			hoverSound.Play();}
+			hoverSound.Play();
+		}
 
 		public void PlaySFXHover(){
-			sliderSound.Play();}
+			sliderSound.Play();
+		}
 
 		public void PlaySwoosh(){
-			swooshSound.Play();}
+			swooshSound.Play();
+		}
 
 		// Are You Sure - Quit Panel Pop Up
 		public void AreYouSure(){
 			exitMenu.SetActive(true);
 			if(extrasMenu) extrasMenu.SetActive(false);
-			DisablePlayCampaign();}
+			DisablePlayCampaign();
+		}
 
 		public void AreYouSureMobile(){
 			exitMenu.SetActive(true);
 			if(extrasMenu) extrasMenu.SetActive(false);
 			mainMenu.SetActive(false);
-			DisablePlayCampaign();}
-
+			DisablePlayCampaign();
+		}
 
         public void ExtrasMenu()
         {
@@ -238,6 +256,7 @@ namespace SlimUI.ModernMenu{
             artMenu.SetActive(false);
             exitMenu.SetActive(false);
         }
+
         public void ArtMenu()
         {
             playMenu.SetActive(false);
@@ -245,7 +264,6 @@ namespace SlimUI.ModernMenu{
             artMenu.SetActive(true);  //Dean added this.
             exitMenu.SetActive(false);
         }
-
 
         public void QuitGame(){
 			#if UNITY_EDITOR
