@@ -873,7 +873,7 @@ GameObject:
   - component: {fileID: 943657388}
   - component: {fileID: 943657387}
   m_Layer: 0
-  m_Name: HeaderBold
+  m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -895,8 +895,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 588.2, y: 54.7}
+  m_AnchoredPosition: {x: 2.8776, y: 11.4128}
+  m_SizeDelta: {x: 758.4753, y: 143.8787}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &943657387
 MonoBehaviour:
@@ -918,7 +918,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Art Stuff
+  m_text: '[name game here]'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: debe894442e153d479c7f9d07cce1276, type: 2}
   m_sharedMaterial: {fileID: 21975412471922176, guid: debe894442e153d479c7f9d07cce1276, type: 2}
