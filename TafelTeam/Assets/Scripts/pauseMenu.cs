@@ -4,7 +4,6 @@ public class pauseMenu : MonoBehaviour
 {
     public GameObject PausePanel;
 
-
     void Update()
     {
         // if spacebar = yes go to mainMenu
@@ -19,6 +18,7 @@ public class pauseMenu : MonoBehaviour
         Time.timeScale = 0;
     }
 
+    // set pause panal inactive
     public void Continue() 
     {
         PausePanel.SetActive(false);
