@@ -28,11 +28,11 @@ public class ZoomCam : MonoBehaviour
         currentPaintingId = paintingId;
 
         Vector3 camPos = PaintingControl.paintingPos;
-        camPos = new Vector3(camPos.x, 0.46f, -0.74f);
+        camPos = new Vector3(camPos.x, 4.25f, 17.36f);
         
         //camRot = zoomCam.transform.rotation(camPos,camPos,camPos);
         Vector3 invPos = PaintingControl.inventoryPos;
-        invPos = new Vector3(invPos.x, -.61f, 2.22f);
+        invPos = new Vector3(invPos.x, -4.25f, 17.36f);
 
         inventory.transform.position = invPos;
         zoomCam.transform.position = camPos;
