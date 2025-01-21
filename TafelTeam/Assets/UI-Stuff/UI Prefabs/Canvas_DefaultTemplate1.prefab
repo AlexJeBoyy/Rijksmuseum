@@ -16389,6 +16389,7 @@ MonoBehaviour:
   playMenu: {fileID: 352449582835580268}
   exitMenu: {fileID: 352803725516592614}
   extrasMenu: {fileID: 351642387022362943}
+  artMenu: {fileID: 0}
   theme: 0
   themeController: {fileID: 11400000, guid: e00c7d2bc58a2424b8dc09ecdafdb067, type: 2}
   mainCanvas: {fileID: 353375068566706746}
