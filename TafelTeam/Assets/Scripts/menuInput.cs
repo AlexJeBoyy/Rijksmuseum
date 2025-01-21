@@ -15,22 +15,26 @@ public class menuInput : MonoBehaviour
     }
 
     //ToMainScene
-    public void ToMainScene(){
+    public void ToMainScene()
+    {
         SceneManager.LoadScene("MainScene");
     }
 
     //QuitGame
-    public void QuitGame(){
+    public void QuitGame()
+    {
         Application.Quit();
     }
 
     //ToMainMenu
-    public void ToMainMenu(){
+    public void ToMainMenu()
+    {
         SceneManager.LoadScene("MainMenu");
     }
 
     //ToAboutUs
-    public void ToAboutUs(){
+    public void ToAboutUs()
+    {
         SceneManager.LoadScene("AboutUs");
     }
 }
