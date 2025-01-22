@@ -48,7 +48,7 @@ namespace SlimUI.ModernMenu
         }
         public void ToVeerleStuff()
         {
-            Application.OpenURL("http://www.pngall.com/wp-content/uploads/2/Question-Mark-PNG-File.png"); // to replace
+            Application.OpenURL("https://www.behance.net/veerledelange");
         }
         public void ToAlexStuff()
         {
@@ -60,7 +60,7 @@ namespace SlimUI.ModernMenu
         }
         public void ToLiviaStuff()
         {
-            Application.OpenURL("https://www.twitch.tv/mushroom_cxw");
+            Application.OpenURL("https://www.behance.net/liviavanleeuwen4");
         }
     }
 }
