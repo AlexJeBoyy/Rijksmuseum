@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
-
+using UnityEngine.SceneManagement;
 public class ItemLocationManager : MonoBehaviour
 {
     public static ItemLocationManager Instance;
@@ -78,6 +78,7 @@ public class ItemLocationManager : MonoBehaviour
             }
             
         }
+        SceneManager.LoadScene("Win");
         Debug.Log("all pieces placed");
         return true;
         

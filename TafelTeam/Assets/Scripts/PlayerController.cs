@@ -1,16 +1,18 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Animations;
 public class PlayerController : MonoBehaviour
 {
     GameObject cam;
     private CharacterController controller;
     Vector2 moveInput;
     private PlayerControls inputActions;
-
+    public Animator animator;
     [SerializeField] private float speed = 5f;
     private void Awake()
     {
+        animator = GetComponent<Animator>();
         inputActions = new PlayerControls();
         controller = GetComponent<CharacterController>();
     }
@@ -32,6 +34,7 @@ public class PlayerController : MonoBehaviour
     private void OnMove(InputAction.CallbackContext context)
     {
         moveInput = context.ReadValue<Vector2>();
+
     }
 
     private void Update()
@@ -47,5 +50,31 @@ public class PlayerController : MonoBehaviour
         {
             //animator = false
         }
+
+        // Prevent movement when zoomed in
+        if (!ZoomCam.camOn)
+        {
+            Vector3 move = new Vector3(moveInput.x, 0f, 0f);
+            controller.Move(move * speed * Time.deltaTime);
+        }
+
+        if (moveInput.x == 0f)// Not moving
+        {
+            animator.SetBool("Idle", true);
+        }
+        // Handle animations
+        else if (moveInput.x > 0.1f) // Moving right
+        {
+            animator.SetBool("Right", true);
+            animator.SetBool("Left", false);
+            animator.SetBool("Idle", false);
+        }
+        else if (moveInput.x < -0.1f) // Moving left
+        {
+            animator.SetBool("Right", false);
+            animator.SetBool("Left", true);
+            animator.SetBool("Idle", false);
+        }
+
     }
 }

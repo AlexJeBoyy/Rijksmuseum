@@ -1,7 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using static UnityEditor.Progress;
+
 
 public class ZoomCam : MonoBehaviour
 {
@@ -28,11 +28,11 @@ public class ZoomCam : MonoBehaviour
         currentPaintingId = paintingId;
 
         Vector3 camPos = PaintingControl.paintingPos;
-        camPos = new Vector3(camPos.x, 4.25f, 17.36f);
+        camPos = new Vector3(camPos.x, 3.95f, 16.46f);
         
         //camRot = zoomCam.transform.rotation(camPos,camPos,camPos);
         Vector3 invPos = PaintingControl.inventoryPos;
-        invPos = new Vector3(invPos.x, -4.25f, 17.36f);
+        invPos = new Vector3(invPos.x, 2.25f, 20.26f);
 
         inventory.transform.position = invPos;
         zoomCam.transform.position = camPos;

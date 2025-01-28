@@ -4,7 +4,7 @@ using UnityEngine;
 public class Refferences : MonoBehaviour
 {
     public static Refferences Instance { get; private set; }
-    public GameObject Inventory { get; private set; }
+    public GameObject Inventory;
     private void Awake()
     {
         // If there is an instance, and it's not me, delete myself.
@@ -17,7 +17,7 @@ public class Refferences : MonoBehaviour
         {
             Instance = this;
         }
-        Inventory = GameObject.FindGameObjectWithTag("Inventory");
+        //Inventory = GameObject.FindGameObjectWithTag("Inventory");
     }
     
 }
