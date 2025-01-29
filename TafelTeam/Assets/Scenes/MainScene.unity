@@ -8451,7 +8451,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3220403219974196396, guid: c538ecb434bd80e41aaddb3d91162c51, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4065969391446752367, guid: c538ecb434bd80e41aaddb3d91162c51, type: 3}
       propertyPath: m_Enabled
@@ -8503,7 +8503,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8697150929879102261, guid: c538ecb434bd80e41aaddb3d91162c51, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
