@@ -5,36 +5,46 @@ using UnityEngine.SceneManagement;
 
 public class menuInput : MonoBehaviour
 {
-
-    public GameObject toScene;
     void Update()
     {
-        // if spacebar = yes go to mainMenu
-        if (Input.GetKeyDown(KeyCode.Space))
+        // Check if the current scene is 'win'
+        if (SceneManager.GetActiveScene().name == "Win")
         {
-            ToMainMenu();
+            // if spacebar = yes go to truthwin
+            if (Input.GetKeyDown(KeyCode.Space))
+            {
+                truthwin();
+            }
+        }
+        else
+        {
+            // if spacebar = yes go to mainMenu (only if not in 'win' scene)
+            if (Input.GetKeyDown(KeyCode.Space))
+            {
+                ToMainMenu();
+            }
         }
     }
 
-    //ToMainScene
+    // ToMainScene
     public void ToMainScene()
     {
         SceneManager.LoadScene("MainScene");
     }
 
-    //QuitGame
+    // QuitGame
     public void QuitGame()
     {
         Application.Quit();
     }
 
-    //ToMainMenu
+    // ToMainMenu
     public void ToMainMenu()
     {
         SceneManager.LoadScene("MainMenu");
     }
 
-    //ToAboutUs
+    // ToAboutUs
     public void ToAboutUs()
     {
         SceneManager.LoadScene("AboutUs");
@@ -43,5 +53,10 @@ public class menuInput : MonoBehaviour
     public void stupidFix()
     {
         SceneManager.LoadScene("DeanPauseMenu");
+    }
+
+    public void truthwin()
+    {
+        SceneManager.LoadScene("truthwin");
     }
 }
