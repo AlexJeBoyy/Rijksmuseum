@@ -360,9 +360,57 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2263848426269301431, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 22.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 2263848426269301431, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.999962
+      objectReference: {fileID: 0}
+    - target: {fileID: 2263848426269301431, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.008726465
+      objectReference: {fileID: 0}
+    - target: {fileID: 2263848426269301431, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -1.14
+      objectReference: {fileID: 0}
+    - target: {fileID: 2263848426269301431, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 9.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2263848426269301431, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -1
+      objectReference: {fileID: 0}
     - target: {fileID: 2459742361699952296, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
       propertyPath: m_Name
       value: MainMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652523499754842385, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_text
+      value: The Lost Arts of Rijksmuseum
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652523499754842385, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_margin.w
+      value: -31.019669
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652523499754842385, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_margin.x
+      value: 1.3738708
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652523499754842385, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_margin.y
+      value: 36.278564
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652523499754842385, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_margin.z
+      value: -14.678558
+      objectReference: {fileID: 0}
+    - target: {fileID: 6652523499754842385, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7086558490825617291, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
       propertyPath: m_AnchorMax.y
@@ -384,6 +432,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7467635402896267500, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8398163632024801633, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -401,9 +453,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3862775772765748300, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 7467635402896267500, guid: c72841efdae888946ba5d7768c483ca6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 5916655798802278684, guid: c72841efdae888946ba5d7768c483ca6, type: 3}

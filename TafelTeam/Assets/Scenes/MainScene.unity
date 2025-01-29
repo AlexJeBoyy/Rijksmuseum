@@ -7466,7 +7466,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1941706126}
-  - {fileID: 1533132609}
   - {fileID: 203165606}
   - {fileID: 510202716}
   m_Father: {fileID: 1366924180}
@@ -7572,7 +7571,7 @@ GameObject:
   - component: {fileID: 1533132611}
   - component: {fileID: 1533132610}
   m_Layer: 0
-  m_Name: Spot Light (5)
+  m_Name: MainLight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7586,12 +7585,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1533132608}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 8.43, y: -31.11, z: -1.95}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1.8300005, y: -1.1100006, z: -2.2500005}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1379767817}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
 --- !u!114 &1533132610
 MonoBehaviour:
@@ -7626,8 +7625,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 0.1
+  m_Color: {r: 0.0044130925, g: 0, b: 0.374663, a: 1}
+  m_Intensity: 0.2
   m_Range: 50
   m_SpotAngle: 44.22078
   m_InnerSpotAngle: 10.494054
@@ -7670,8 +7669,8 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 7108
-  m_UseColorTemperature: 1
+  m_ColorTemperature: 8000
+  m_UseColorTemperature: 0
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
@@ -11057,6 +11056,7 @@ SceneRoots:
   - {fileID: 1900038494}
   - {fileID: 413850041}
   - {fileID: 1366924180}
+  - {fileID: 1533132609}
   - {fileID: 1813766132}
   - {fileID: 1292144882}
   - {fileID: 1933599095}

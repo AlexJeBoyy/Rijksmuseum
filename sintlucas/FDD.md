@@ -25,5 +25,24 @@ Of course, the developers will have to make sure that the design is feasible and
 
 
 
-character in a 2d scene left to right, 3d background, 2d character.
+Character: The character is a paint restourer. Its drawn and animated in 2D (kind of pixel art style). 
+It's made to only move left and right. 
+Made by Livia.
+
+Background: The background is made in 3D and realistic textures. It's used to kind of emerge you in the world and make it look nice.
+Made by Eric (he also made the intro video).
+
+Paintings: Paintings are made to hold most of the functionality like clicking on the paintings and zooming in on them.
+When you click on a piece of the painting that doesn't fit there you get it in your inventory and when your on the painting that the
+piece is suposed to be on and click on the piece it goes in the painting.
+Paintings and pieces made by Veerle.
+
+Menu's: The menu's are made to make the game look nicer and feel more profecional.
+Made by dean.
+
+Funcionality of the game: 
+*Character can walk
+*You can click on paintings to zoom in on them.
+*If you click on a piece of the painting that doesn't fit there you zoom in
+
 
