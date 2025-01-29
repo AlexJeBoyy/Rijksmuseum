@@ -42,13 +42,13 @@ public class PlayerController : MonoBehaviour
         //makes it so that if you are zoomed in you cant move
         if (ZoomCam.camOn == false)
         {
-            //animator = true
+
             Vector3 move = new Vector3(moveInput.x, 0f, 0f);
             controller.Move(move * speed * Time.deltaTime);
         }
         else
         {
-            //animator = false
+
         }
 
         // Prevent movement when zoomed in
@@ -57,12 +57,12 @@ public class PlayerController : MonoBehaviour
             Vector3 move = new Vector3(moveInput.x, 0f, 0f);
             controller.Move(move * speed * Time.deltaTime);
         }
-
+        // Handle animations
         if (moveInput.x == 0f)// Not moving
         {
             animator.SetBool("Idle", true);
         }
-        // Handle animations
+
         else if (moveInput.x > 0.1f) // Moving right
         {
             animator.SetBool("Right", true);
