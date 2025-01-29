@@ -5,6 +5,8 @@ using UnityEngine.SceneManagement;
 
 public class menuInput : MonoBehaviour
 {
+
+    public GameObject toScene;
     void Update()
     {
         // if spacebar = yes go to mainMenu
