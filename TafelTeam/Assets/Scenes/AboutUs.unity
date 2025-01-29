@@ -196,6 +196,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2712321415684118667, guid: 8f63f4f212176864cb396c6dd306e876, type: 3}
+      propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
+      value: Eric | Art Director - Made all the 3d stuff, including the Intro video.
+      objectReference: {fileID: 0}
     - target: {fileID: 3365784344679573533, guid: 8f63f4f212176864cb396c6dd306e876, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
