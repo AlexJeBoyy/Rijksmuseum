@@ -47,7 +47,7 @@ Funcionality of the game:
 *If you click on a piece of the painting that doesn't fit there you get it in your inventory.
 *When you click on the piece in your inventory and are on the coresponding painting it goes back into that painting in the right place. 
 *If all pieces are collected you win the game and are moved to another scene. 
-Made by Alex.
+Coded by Alex.
 
 
 
