@@ -37,4 +37,9 @@ public class menuInput : MonoBehaviour
     {
         SceneManager.LoadScene("AboutUs");
     }
+
+    public void stupidFix()
+    {
+        SceneManager.LoadScene("DeanPauseMenu");
+    }
 }

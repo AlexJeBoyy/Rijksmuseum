@@ -1113,9 +1113,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3199485996945178121, guid: 99cdf26de974425478c5b6689349bba1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3597947306317716325, guid: 99cdf26de974425478c5b6689349bba1, type: 3}
       propertyPath: m_Name
       value: PauseMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 3630328111273504068, guid: 99cdf26de974425478c5b6689349bba1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3698103197733447832, guid: 99cdf26de974425478c5b6689349bba1, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 54.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5236649562757002868, guid: 99cdf26de974425478c5b6689349bba1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8906196222925642149, guid: 99cdf26de974425478c5b6689349bba1, type: 3}
       propertyPath: m_Camera
