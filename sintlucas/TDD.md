@@ -13,10 +13,10 @@ We are making the game in:
 Unity version
 600.0.23f1
 
-For 3D stuff we use:
+For 3D we use:
 Blender
 
-For 2D stuff we use:
+For 2D we use:
 Procreate and Clip Studio Paint
 
 
