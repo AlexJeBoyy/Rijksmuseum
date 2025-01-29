@@ -37,12 +37,19 @@ When you click on a piece of the painting that doesn't fit there you get it in y
 piece is suposed to be on and click on the piece it goes in the painting.
 Paintings and pieces made by Veerle.
 
-Menu's: The menu's are made to make the game look nicer and feel more profecional.
+Menu's: The menu's are made to make the game look nicer and feel more profecional and inform the players about the makers and paintings. 
 Made by dean.
 
 Funcionality of the game: 
-*Character can walk
-*You can click on paintings to zoom in on them.
-*If you click on a piece of the painting that doesn't fit there you zoom in
+*Character can walk left and right.
+*You can click on paintings to zoom in on them and the inventory automatically opens.
+*If you click on the wall behind the painting or on 'esc' on your keyboard you exit the painting zoom.
+*If you click on a piece of the painting that doesn't fit there you get it in your inventory.
+*When you click on the piece in your inventory and are on the coresponding painting it goes back into that painting in the right place. 
+*If all pieces are collected you win the game and are moved to another scene. 
+Made by Alex.
+
+
+
 
 
