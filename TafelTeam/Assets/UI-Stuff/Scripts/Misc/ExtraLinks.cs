@@ -56,7 +56,7 @@ namespace SlimUI.ModernMenu
         }
         public void ToEricStuff()
         {
-            Application.OpenURL("https://www.youtube.com/channel/UC332TGa1elvsrkJ-nRyObJw");
+            Application.OpenURL("https://www.behance.net/erichochste");
         }
         public void ToLiviaStuff()
         {
